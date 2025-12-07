@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartinha Especial - Permanente</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7e6e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            overflow: hidden; 
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            opacity: 0; 
+            transform: scale(0.8) translateY(20px); 
+            animation: fadeInScale 1.5s ease-out forwards; 
+        }
+        @keyframes fadeInScale {
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+        h1 {
+            color: #d1648a; 
+            font-size: 2.5em;
+            margin-bottom: 25px;
+        }
+        .texto-principal {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+            line-height: 1.6;
+            font-size: 1.8em; 
+            font-weight: bold;
+            color: #d1648a; 
+            background-color: #ffe3e8;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .assinatura {
+            margin-top: 30px;
+            font-weight: bold;
+            color: #555;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Uma Mensagem Especial!</h1>
+        <div class="texto-principal">
+            <p>te adoro boboca</p>
+        </div>
+        <p class="assinatura">Com todo o carinho ❤️</p>
+    </div>
+    </body>
+</html>
